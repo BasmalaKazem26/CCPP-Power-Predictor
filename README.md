@@ -46,6 +46,4 @@ streamlit run app.py
 
 
 
-## Authors
-- Basmala kazem
   
