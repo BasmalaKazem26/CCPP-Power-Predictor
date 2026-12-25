@@ -1,7 +1,11 @@
 """Project-wide constants."""
 from __future__ import annotations
+from pathlib import Path
 
-DEFAULT_DATA_PATH = "CCPP/Folds5x2_pp.xlsx"
+BASE_DIR = Path(__file__).resolve().parent.parent
+
+DEFAULT_DATA_PATH = BASE_DIR / "CCPP" / "Folds5x2_pp.xlsx"
+# DEFAULT_DATA_PATH = "CCPP/Folds5x2_pp.xlsx"
 FEATURES = ["AT", "V", "AP", "RH"]
 TARGET = "PE"
 RANDOM_STATE = 42
